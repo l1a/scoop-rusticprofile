@@ -1,16 +1,16 @@
 {
-    "version": "0.2.66",
+    "version": "0.2.69",
     "description": "A local, per-machine scheduler and orchestrator for rustic backups",
     "homepage": "https://github.com/l1a/rusticprofile",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/l1a/rusticprofile/releases/download/v0.2.66/rusticprofile-windows-x86_64.exe#/rusticprofile.exe",
-            "hash": "d3eb83cda44cbab62c6961d7d35e53466787b7258156e1f31d1880d3cf6910e3"
+            "url": "https://github.com/l1a/rusticprofile/releases/download/v0.2.69/rusticprofile-windows-x86_64.exe#/rusticprofile.exe",
+            "hash": "40d7e42891a418575317196639f2d3acac778d0f862b4cb0ae1f2b85153fc7ba"
         },
         "arm64": {
-            "url": "https://github.com/l1a/rusticprofile/releases/download/v0.2.66/rusticprofile-windows-arm64.exe#/rusticprofile.exe",
-            "hash": "8e02ca7f164e3f419f2b4bbfebc60a511d8ecd3f253896e69362b188df6ef9ad"
+            "url": "https://github.com/l1a/rusticprofile/releases/download/v0.2.69/rusticprofile-windows-arm64.exe#/rusticprofile.exe",
+            "hash": "13df6b9d26bd2fdd874299ba663722367eca9d18ab2c7a9de6a054e2901d5b08"
         }
     },
     "bin": "rusticprofile.exe",
